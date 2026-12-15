@@ -1,0 +1,1049 @@
+{
+  "version": "2.6.2",
+  "summary": {
+    "title": "Equipo 3 Oxygen",
+    "owner": "Equipo 3",
+    "description": "Aplicación web para registrar desplazamientos y calcular la huella de carbono (React, API Express, MongoDB y JWT)",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [
+      {
+        "name": "Adriana"
+      },
+      {
+        "name": "Carlos"
+      },
+      {
+        "name": "Iván"
+      },
+      {
+        "name": "Borja"
+      }
+    ],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "En el aula",
+        "diagramType": "STRIDE",
+        "placeholder": "Descripción de nuevo diagrama STRIDE",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [
+          {
+            "position": {
+              "x": 91.25,
+              "y": 230
+            },
+            "size": {
+              "width": 110,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Usuario"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 1,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "34551da7-9a70-4916-b7e9-4824a8637711"
+                },
+                {
+                  "group": "right",
+                  "id": "0b9652a0-1834-4a75-9bd3-eadea70e1804"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c4ae4e00-f0a5-42d8-bfea-3b7a3786088a"
+                },
+                {
+                  "group": "left",
+                  "id": "0fcfa9a2-8e9b-4309-841f-9eb63abf8988"
+                }
+              ]
+            },
+            "id": "df1b65fe-f6da-44fd-b791-41ae4253a54f",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Usuario",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 90,
+              "y": 440
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Admin"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "34551da7-9a70-4916-b7e9-4824a8637711"
+                },
+                {
+                  "group": "right",
+                  "id": "0b9652a0-1834-4a75-9bd3-eadea70e1804"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c4ae4e00-f0a5-42d8-bfea-3b7a3786088a"
+                },
+                {
+                  "group": "left",
+                  "id": "0fcfa9a2-8e9b-4309-841f-9eb63abf8988"
+                }
+              ]
+            },
+            "id": "3183902d-1508-4df0-96a5-c448567f8864",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Admin",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 510,
+              "y": 400
+            },
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "API Express"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 4,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "0a9da3be-d6f0-4059-8ffa-f66415405504"
+                },
+                {
+                  "group": "right",
+                  "id": "a63da74b-6be5-4da8-ba49-58759c451f52"
+                },
+                {
+                  "group": "bottom",
+                  "id": "a57ed6eb-cc5a-481d-ab78-eb21818d1e65"
+                },
+                {
+                  "group": "left",
+                  "id": "7ee94ff5-6427-4b8e-ac23-197b9733d465"
+                }
+              ]
+            },
+            "id": "bb483798-7b50-4baa-a002-de32f3b7cf73",
+            "data": {
+              "type": "tm.Process",
+              "name": "API Express",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "95849403-9f1f-4c11-9cfc-7cd009d91a86",
+                  "title": "Borrado de actividades ajenas sin token",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering / Manipulación",
+                  "description": "Un atacante anónimo que conozca el userId y el activityId puede borrar actividades registradas de otra persona en API Express porque la ruta DELETE /api/activities/deleteActivity/userId/:userId/activityId/:activityId es pública y no exige token, lo que provoca la pérdida de los registros de huella de carbono de la víctima.",
+                  "mitigation": "Riesgo: Probabilidad 6.2 (Alta) x Impacto 5.5 (Media) = High. Exigir middleware de autenticación JWT en la ruta de borrado y verificar que el userId de la URL coincida con el del token.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": "5,85"
+                },
+                {
+                  "id": "2720399d-bd28-45c0-aa09-a0916eb00e0b",
+                  "title": "Acceso administrativo por SSH mediante contraseña sin clave pública",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing / Spoofing",
+                  "description": "Un atacante en la red puede obtener acceso remoto por SSH en el servidor donde corre API Express mediante fuerza bruta o credenciales filtradas porque SSH permite autenticación por usuario y contraseña sin exigir Ed25519 o RSA ni bloqueo de intentos, lo que provoca el control total sobre la máquina y los contenedores de la aplicación.",
+                  "mitigation": "Riesgo: Probabilidad 6 (Alta) x Impacto 7 (Alta) = High. Deshabilitar el acceso mediante contraseña en SSH para exigir autenticación por clave Ed25519 o RSA y activar un bloqueo automático ante intentos fallidos (como Fail2ban).",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": "6"
+                },
+                {
+                  "id": "aa6d0117-72ef-40d3-b372-04622f1d5428",
+                  "title": "Exposición de URI y usuario de MongoDB en los logs de arranque",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure / Brecha de información",
+                  "description": "Un usuario con acceso de lectura a los registros de contenedores puede obtener el usuario y la URI de conexión a la base de datos en API Express porque service.js escribe estos datos en consola al arrancar, lo que provoca la filtración de credenciales de infraestructura.",
+                  "mitigation": "Riesgo: Probabilidad 4 (Media) x Impacto 5 (Media) = Medium. Eliminar el console.log de la URI de MongoDB en service.js o enmascarar las credenciales antes de registrar el arranque.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": "5"
+                },
+                {
+                  "id": "36f5a751-7707-45ae-92ce-2f1da182cd55",
+                  "title": "Eliminación de usuarios sin rastro de auditoría",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation / Repudiación",
+                  "description": "Un usuario con permisos de administrador puede borrar cuentas a través de la ruta /api/users/deleteUser en API Express y negar posteriormente su autoría porque el servidor no guarda un historial con quién ejecutó la acción ni cuándo ocurrió, lo que provoca la falta de trazabilidad ante incidentes.",
+                  "mitigation": "Riesgo: Probabilidad 4 (Media) x Impacto 5 (Media) = Medium. Guardar en una colección o fichero de auditoría de solo escritura el ID del administrador que ejecuta el borrado, la cuenta afectada, la dirección IP y la fecha exacta antes de eliminar el registro.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": "5"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 3,
+                "tampering": 2,
+                "repudiation": 1,
+                "informationDisclosure": 2,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
+            }
+          },
+          {
+            "position": {
+              "x": 510,
+              "y": 230
+            },
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend React"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "0a9da3be-d6f0-4059-8ffa-f66415405504"
+                },
+                {
+                  "group": "right",
+                  "id": "a63da74b-6be5-4da8-ba49-58759c451f52"
+                },
+                {
+                  "group": "bottom",
+                  "id": "a57ed6eb-cc5a-481d-ab78-eb21818d1e65"
+                },
+                {
+                  "group": "left",
+                  "id": "7ee94ff5-6427-4b8e-ac23-197b9733d465"
+                }
+              ]
+            },
+            "id": "0b122c6d-a598-41cc-b3a5-923d90321196",
+            "data": {
+              "type": "tm.Process",
+              "name": "Frontend React",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "7822709f-a33d-4ce7-bc6a-6ab9de3750d1",
+                  "title": "Escalada de privilegios mediante plugins en Visual Studio Code",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege / Elevación de privilegios",
+                  "description": "Un atacante que publique una extensión maliciosa de Visual Studio Code puede ejecutar comandos y acceder a secretos locales desde Frontend React porque el entorno de desarrollo permite instalar plugins de terceros sin restricción ni auditoría, lo que provoca la obtención de privilegios de desarrollador para modificar código o desplegar cambios maliciosos.",
+                  "mitigation": "Riesgo: Probabilidad 5 (Media) x Impacto 7 (Alta) = High. Restringir las extensiones permitidas mediante lista blanca en el equipo, mantener activo el modo Workspace Trust de VS Code, no guardar secretos reales en archivos .env locales y exigir revisión por Pull Request antes de integrar cambios.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": "6"
+                },
+                {
+                  "id": "eddcf634-7c5d-43d3-bdc5-5baf66b8ca81",
+                  "title": "Robo de token JWT guardado en sessionStorage mediante XSS",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure / Brecha de información",
+                  "description": "Un atacante que inyecte código JavaScript malicioso en Frontend React puede leer el token de sesión del usuario porque la aplicación almacena el JWT en sessionStorage accesible desde el DOM, lo que provoca la suplantación de identidad hasta que caduque el token.",
+                  "mitigation": "Riesgo: Probabilidad 5 (Media) x Impacto 7 (Alta) = High. Guardar el token JWT en una cookie segura para que no sea accesible desde JavaScript y añadir cabeceras de seguridad CSP para bloquear la ejecución de scripts maliciosos.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": "6"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 3
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 820,
+              "y": 410
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "MongoDB"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 6,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "829e4d06-b9fc-40ab-a5b9-c6efe1025777"
+                },
+                {
+                  "group": "right",
+                  "id": "1106042b-2191-46b4-ae8b-f09780dc2587"
+                },
+                {
+                  "group": "bottom",
+                  "id": "3c777c7b-7236-4ecb-af6d-00041b3de149"
+                },
+                {
+                  "group": "left",
+                  "id": "a65cb2da-f99b-4f63-a804-72eac5c030af"
+                }
+              ]
+            },
+            "id": "218d4c16-0724-4262-8f7b-99fca1176582",
+            "data": {
+              "type": "tm.Store",
+              "name": "MongoDB",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "id": "ccc4b13e-af4b-41b7-9e09-26fdba825517",
+                  "title": "Saturación de recursos en MongoDB por consultas masivas sin paginación",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service / Denegación de servicio",
+                  "description": "Un atacante externo puede agotar la memoria RAM y la CPU en MongoDB realizando peticiones repetidas de consulta de actividades sobre cuentas con miles de registros porque las búsquedas en la colección se ejecutan sin paginación ni límite de documentos devueltos, lo que provoca la caída o bloqueo de la base de datos.",
+                  "mitigation": "Riesgo: Probabilidad 5 (Media) x Impacto 5 (Media) = Medium. Implementar paginación obligatoria en las consultas de Mongoose limitando a 50 documentos por petición, añadir índices en los campos de búsqueda y fijar límites de memoria y CPU al contenedor en Docker Compose.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": "5"
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1
+              }
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "login y registro de actividades",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "login y registro de actividades"
+            ],
+            "id": "3019fa90-a3cc-4186-8056-9553d3801173",
+            "source": {
+              "x": 201,
+              "y": 276
+            },
+            "target": {
+              "cell": "bb483798-7b50-4baa-a002-de32f3b7cf73",
+              "port": "7ee94ff5-6427-4b8e-ac23-197b9733d465"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "consultas a base de datos",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "consultas a base de datos"
+            ],
+            "id": "d4913723-d514-412c-98de-acc0fcaf06d8",
+            "source": {
+              "cell": "bb483798-7b50-4baa-a002-de32f3b7cf73",
+              "port": "a63da74b-6be5-4da8-ba49-58759c451f52"
+            },
+            "target": {
+              "cell": "218d4c16-0724-4262-8f7b-99fca1176582",
+              "port": "a65cb2da-f99b-4f63-a804-72eac5c030af"
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              ""
+            ],
+            "id": "adccadda-8666-407c-b663-bc7b241d9b69",
+            "source": {
+              "x": 250,
+              "y": 210
+            },
+            "target": {
+              "x": 250,
+              "y": 530
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "navegación web",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "navegación web"
+            ],
+            "id": "a1d9708f-51fd-4a4b-99b4-1a49521651e9",
+            "source": {
+              "x": 201,
+              "y": 257
+            },
+            "target": {
+              "cell": "0b122c6d-a598-41cc-b3a5-923d90321196",
+              "port": "7ee94ff5-6427-4b8e-ac23-197b9733d465"
+            },
+            "vertices": [
+              {
+                "x": 320,
+                "y": 257
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "gestión de usuarios",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "gestión de usuarios"
+            ],
+            "id": "e9712259-85e2-46f6-8dfd-d6419ebcbac5",
+            "source": {
+              "cell": "3183902d-1508-4df0-96a5-c448567f8864",
+              "port": "0b9652a0-1834-4a75-9bd3-eadea70e1804"
+            },
+            "target": {
+              "cell": "bb483798-7b50-4baa-a002-de32f3b7cf73",
+              "port": "7ee94ff5-6427-4b8e-ac23-197b9733d465"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "peticiones REST con JWT",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "6e4c6a6a-1309-4f8b-9582-a1fcc1f1f605",
+                  "title": "Lectura de respuestas desde dominios externos por CORS abierto",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure / Brecha de información",
+                  "description": "Un sitio web malicioso visitado por un usuario autenticado puede realizar peticiones y leer respuestas de la API en el flujo peticiones REST con JWT porque Express usa cors() sin opciones aceptando cualquier origen, lo que provoca la fuga de datos de la sesión.",
+                  "mitigation": "Riesgo: Probabilidad 5 (Media) x Impacto 4 (Media) = Medium. Restringir la política CORS en Express para aceptar peticiones únicamente desde la URL oficial del frontend y bloquear el acceso desde dominios externos no autorizados.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": "5"
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "peticiones REST con JWT"
+            ],
+            "id": "8d696b26-242b-4247-8ff7-cc3247833db8",
+            "source": {
+              "cell": "0b122c6d-a598-41cc-b3a5-923d90321196",
+              "port": "a57ed6eb-cc5a-481d-ab78-eb21818d1e65"
+            },
+            "target": {
+              "cell": "bb483798-7b50-4baa-a002-de32f3b7cf73",
+              "port": "0a9da3be-d6f0-4059-8ffa-f66415405504"
+            }
+          }
+        ]
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Irene",
+    "threatTop": 8
+  }
+}
